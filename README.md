@@ -33,6 +33,7 @@ On the paid tier I estimate less than $0.01 per question.
 ```
 pip install -r requirements.txt
 streamlit run app.py
+**Try it live:** https://diva-chatbot.streamlit.app
 ```
 
 Set your Gemini key as an environment variable called `GEMINI_API_KEY`. Never put it in the code.
